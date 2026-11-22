@@ -19,7 +19,7 @@ depends=(
 )
 makedepends=('cmake' 'extra-cmake-modules')
 source=("$_pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('SKIP')
+sha256sums=('f70a3d22cfc34f623778ebf802e58540d5de6481e233ace5af7c751cf92f840b')
 
 build() {
   # KDE calendars (Akonadi) are left out: they would pull in the whole Akonadi stack.
