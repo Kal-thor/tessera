@@ -1,0 +1,3401 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the tessera package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: tessera\n"
+"Report-Msgid-Bugs-To: https://github.com/Kal-thor/tessera/issues\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: package/contents/config/config.qml:8
+#, kde-format
+msgctxt "@title"
+msgid "General"
+msgstr ""
+
+#: package/contents/config/config.qml:13
+#, kde-format
+msgctxt "@title"
+msgid "Appearance"
+msgstr ""
+
+#: package/contents/config/config.qml:18
+#, kde-format
+msgctxt "@title"
+msgid "Layout and typography"
+msgstr ""
+
+#: package/contents/config/config.qml:23
+#, kde-format
+msgctxt "@title"
+msgid "Tiles"
+msgstr ""
+
+#: package/contents/config/config.qml:28
+#, kde-format
+msgctxt "@title"
+msgid "Saved layouts"
+msgstr ""
+
+#: package/contents/config/config.qml:33
+#, kde-format
+msgctxt "@title"
+msgid "Backup"
+msgstr ""
+
+#: package/contents/ui/AlphabetGrid.qml:35
+#, kde-format
+msgctxt "@label accessible"
+msgid "Jump to letter"
+msgstr ""
+
+#: package/contents/ui/AlphabetGrid.qml:48
+#, kde-format
+msgctxt "@info accessible"
+msgid "%1, no apps"
+msgstr ""
+
+#: package/contents/ui/AppContextMenu.qml:61
+#: package/contents/ui/TileContextMenu.qml:75
+#, kde-format
+msgctxt "@title:menu an app's recently opened files"
+msgid "Recent files"
+msgstr ""
+
+#: package/contents/ui/AppContextMenu.qml:83
+#: package/contents/ui/TileContextMenu.qml:97
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Forget Recent Files"
+msgstr ""
+
+#: package/contents/ui/AppContextMenu.qml:89
+#: package/contents/ui/SearchResultMenu.qml:68
+#: package/contents/ui/TileContextMenu.qml:235
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Unpin from Start"
+msgstr ""
+
+#: package/contents/ui/AppContextMenu.qml:89
+#: package/contents/ui/PlacesPanel.qml:389
+#: package/contents/ui/SearchResultMenu.qml:68
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Pin to Start"
+msgstr ""
+
+#: package/contents/ui/AppContextMenu.qml:95
+#: package/contents/ui/PlacesPanel.qml:341
+#: package/contents/ui/SearchResultMenu.qml:37
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open"
+msgstr ""
+
+#: package/contents/ui/AppContextMenu.qml:100
+#: package/contents/ui/TileContextMenu.qml:456
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Edit Application…"
+msgstr ""
+
+#: package/contents/ui/AppContextMenu.qml:107
+#: package/contents/ui/BackgroundContextMenu.qml:123
+#: package/contents/ui/Rail.qml:193 package/contents/ui/TileContextMenu.qml:464
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Configure Tessera…"
+msgstr ""
+
+#: package/contents/ui/AppList.qml:89
+#, kde-format
+msgctxt "@item:inlistbox app category"
+msgid "All applications"
+msgstr ""
+
+#: package/contents/ui/AppList.qml:185
+#, kde-format
+msgctxt "@label accessible"
+msgid "All apps"
+msgstr ""
+
+#: package/contents/ui/AppList.qml:230
+#, kde-format
+msgctxt "@title:group"
+msgid "Recently added"
+msgstr ""
+
+#: package/contents/ui/AppList.qml:253
+#, kde-format
+msgctxt "@title:group"
+msgid "Most used"
+msgstr ""
+
+#: package/contents/ui/AppList.qml:319
+#, kde-format
+msgctxt "@info"
+msgid "Loading apps…"
+msgstr ""
+
+#: package/contents/ui/AppList.qml:319
+#, kde-format
+msgctxt "@info"
+msgid "No apps found"
+msgstr ""
+
+#: package/contents/ui/AppList.qml:333 package/contents/ui/AppList.qml:345
+#, kde-format
+msgctxt "@action:button accessible"
+msgid "%1, show alphabet"
+msgstr ""
+
+#: package/contents/ui/AppRow.qml:34
+#, kde-format
+msgctxt "@info:accessible app name, newly installed"
+msgid "%1, new"
+msgstr ""
+
+#: package/contents/ui/AppRow.qml:35
+#, kde-format
+msgctxt "@info:accessible app name and its unread count"
+msgid "%1, %2 new items"
+msgstr ""
+
+#: package/contents/ui/AppRow.qml:97
+#, kde-format
+msgctxt "@info:status newly installed app"
+msgid "New"
+msgstr ""
+
+#: package/contents/ui/BackgroundContextMenu.qml:27
+#, kde-format
+msgctxt "@action:inmenu undo a change to the tiles"
+msgid "Undo"
+msgstr ""
+
+#: package/contents/ui/BackgroundContextMenu.qml:34
+#, kde-format
+msgctxt "@action:inmenu redo a change to the tiles"
+msgid "Redo"
+msgstr ""
+
+#: package/contents/ui/BackgroundContextMenu.qml:43
+#, kde-format
+msgctxt "@title:menu saved tile layouts"
+msgid "Layouts"
+msgstr ""
+
+#: package/contents/ui/BackgroundContextMenu.qml:50
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "No saved layouts yet"
+msgstr ""
+
+#: package/contents/ui/BackgroundContextMenu.qml:67
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Save Current Layout As…"
+msgstr ""
+
+#: package/contents/ui/BackgroundContextMenu.qml:73
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Import Kickoff Favourites"
+msgstr ""
+
+#: package/contents/ui/BackgroundContextMenu.qml:79
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Manage Layouts…"
+msgstr ""
+
+#: package/contents/ui/BackgroundContextMenu.qml:86
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Lock layout"
+msgstr ""
+
+#: package/contents/ui/BackgroundContextMenu.qml:95
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Add a clock tile"
+msgstr ""
+
+#: package/contents/ui/BackgroundContextMenu.qml:102
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Add a weather tile"
+msgstr ""
+
+#: package/contents/ui/BackgroundContextMenu.qml:109
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Add a calendar tile"
+msgstr ""
+
+#: package/contents/ui/BackgroundContextMenu.qml:116
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Add a media tile"
+msgstr ""
+
+#: package/contents/ui/BackupActions.qml:67
+#: package/contents/ui/BackupActions.qml:77
+#: package/contents/ui/BackupActions.qml:94
+#, kde-format
+msgctxt "@info"
+msgid "The layout couldn't be replaced right now. Nothing was changed."
+msgstr ""
+
+#: package/contents/ui/BackupDialogs.qml:25
+#, kde-format
+msgctxt "@title:window"
+msgid "Back Up Tessera"
+msgstr ""
+
+#: package/contents/ui/BackupDialogs.qml:28
+#: package/contents/ui/BackupDialogs.qml:36
+#, kde-format
+msgctxt "@item file type"
+msgid "Tessera backups (*.json)"
+msgstr ""
+
+#: package/contents/ui/BackupDialogs.qml:34
+#, kde-format
+msgctxt "@title:window"
+msgid "Restore Tessera From a Backup"
+msgstr ""
+
+#: package/contents/ui/BackupDialogs.qml:42
+#, kde-format
+msgctxt "@title:window"
+msgid "Restore From Backup?"
+msgstr ""
+
+#: package/contents/ui/BackupDialogs.qml:43
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Your tiles and Tessera settings will be replaced with the ones in the backup."
+msgstr ""
+
+#: package/contents/ui/BackupDialogs.qml:44
+#: package/contents/ui/BackupDialogs.qml:55
+#, kde-format
+msgctxt "@info"
+msgid ""
+"A copy of how things are now is saved first, in ~/.local/share/tessera/"
+"backups."
+msgstr ""
+
+#: package/contents/ui/BackupDialogs.qml:47
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Restored. Your previous setup was saved in ~/.local/share/tessera/backups."
+msgstr ""
+
+#: package/contents/ui/BackupDialogs.qml:53
+#, kde-format
+msgctxt "@title:window"
+msgid "Start Over?"
+msgstr ""
+
+#: package/contents/ui/BackupDialogs.qml:54
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Your tiles will be replaced with the starter layout (Productivity, Web and "
+"Media). Settings are kept."
+msgstr ""
+
+#: package/contents/ui/BackupDialogs.qml:57
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Started over. Your previous tiles were saved in ~/.local/share/tessera/"
+"backups."
+msgstr ""
+
+#: package/contents/ui/BackupDialogs.qml:30
+#, kde-format
+msgctxt "@info"
+msgid "Saved to %1."
+msgstr ""
+
+#: package/contents/ui/CompactButton.qml:16
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Open the start menu"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:48
+#, kde-format
+msgctxt "@action:button accessible %1 is a setting"
+msgid "Choose colour: %1"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:59
+#, kde-format
+msgctxt "@label colour not set"
+msgid "Theme"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:72
+#, kde-format
+msgctxt "@action:button"
+msgid "Use theme colour"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:86
+#, kde-format
+msgctxt "@title:window"
+msgid "Choose a background picture"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:87
+#, kde-format
+msgctxt "@item:inlistbox file type"
+msgid "Pictures (*.png *.jpg *.jpeg *.webp *.svg)"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:95
+#, kde-format
+msgctxt "@label"
+msgid "Position:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:96
+#, kde-format
+msgctxt "@option:check"
+msgid "Float above the panel instead of attaching to it"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:101
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Gap:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:108
+#, kde-format
+msgctxt "@label accessible"
+msgid "Gap between the launcher and the panel, in pixels"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:110
+#, kde-format
+msgctxt "@label unit"
+msgid "px"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:114
+#, kde-format
+msgctxt "@label"
+msgid "Launcher background:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:115
+#, kde-format
+msgctxt "@option:radio"
+msgid "Plasma theme"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:121
+#, kde-format
+msgctxt "@option:radio"
+msgid "Custom"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:128
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Style:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:132
+#, kde-format
+msgctxt "@item:inlistbox launcher style"
+msgid "Solid"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:133
+#, kde-format
+msgctxt "@item:inlistbox launcher style"
+msgid "Glass"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:134
+#, kde-format
+msgctxt "@item:inlistbox launcher style"
+msgid "Matte"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:135
+#, kde-format
+msgctxt "@item:inlistbox launcher style"
+msgid "Satin"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:136
+#, kde-format
+msgctxt "@item:inlistbox launcher style"
+msgid "Clear (blur only)"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:141
+#, kde-format
+msgctxt "@label"
+msgid "Colour:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:144
+#, kde-format
+msgctxt "@label:slider"
+msgid "Frost:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:144
+#, kde-format
+msgctxt "@label:slider"
+msgid "Opacity:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:152
+#: package/contents/ui/ConfigTiles.qml:61
+#: package/contents/ui/ConfigTiles.qml:157
+#, kde-format
+msgctxt "@label percentage"
+msgid "%1%"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:157
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Rounded corners:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:161
+#: package/contents/ui/ConfigAppearance.qml:233
+#, kde-format
+msgctxt "@label pixels"
+msgid "%1 px"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:166
+#, kde-format
+msgctxt "@label"
+msgid "Picture:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:172
+#: package/contents/ui/ConfigGeneral.qml:73
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "None"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:174
+#: package/contents/ui/ConfigGeneral.qml:96
+#, kde-format
+msgctxt "@action:button"
+msgid "Choose…"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:178
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove picture"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:186
+#, kde-format
+msgctxt "@label"
+msgid "Effects:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:187
+#, kde-format
+msgctxt "@option:check"
+msgid "Blur what's behind the launcher"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:194
+#, kde-format
+msgctxt "@option:check"
+msgid "Shadow"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:200
+#, kde-format
+msgctxt "@label"
+msgid "Side bar background:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:208
+#, kde-format
+msgctxt "@label"
+msgid "App list background:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:219
+#, kde-format
+msgctxt "@label"
+msgid "Search box corners:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:222
+#: package/contents/ui/ConfigLayout.qml:57
+#, kde-format
+msgctxt "@option:check"
+msgid "Custom"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:237
+#, kde-format
+msgctxt "@label"
+msgid "Search box colour:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:238
+#, kde-format
+msgctxt "@label"
+msgid "Highlight colour:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:240
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Used for selected and hovered rows and tile outlines. Tiles keep their own "
+"colours."
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:248
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Tile keyboard focus:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:252
+#, kde-format
+msgctxt "@item:inlistbox tile focus style"
+msgid "Tessera outline"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:253
+#, kde-format
+msgctxt "@item:inlistbox tile focus style"
+msgid "Theme"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:260
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Buttons and rows:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:264
+#, kde-format
+msgctxt "@item:inlistbox button style"
+msgid "Theme"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:265
+#, kde-format
+msgctxt "@item:inlistbox button style"
+msgid "Tessera (opens faster)"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:266
+#, kde-format
+msgctxt "@item:inlistbox button style"
+msgid "Theme highlight (opens faster)"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:272
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Tessera draws the hover and selection of the bar, list and Places itself, in "
+"the highlight colour, instead of using the Plasma theme's button artwork. "
+"Theme highlight keeps the theme's artwork but shares one highlight that "
+"moves to the item under the pointer or selected. Both have fewer parts than "
+"Theme, so the menu opens faster."
+msgstr ""
+
+#: package/contents/ui/ConfigBackup.qml:31
+#, kde-format
+msgctxt "@label"
+msgid "Backup:"
+msgstr ""
+
+#: package/contents/ui/ConfigBackup.qml:34
+#, kde-format
+msgctxt "@action:button"
+msgid "Back Up Tiles and Settings…"
+msgstr ""
+
+#: package/contents/ui/ConfigBackup.qml:44
+#, kde-format
+msgctxt "@info"
+msgid ""
+"One file with your tiles, groups and folders and all Tessera settings. Only "
+"you can read it: it can contain your calendar link."
+msgstr ""
+
+#: package/contents/ui/ConfigBackup.qml:48
+#, kde-format
+msgctxt "@action:button"
+msgid "Restore From a Backup…"
+msgstr ""
+
+#: package/contents/ui/ConfigBackup.qml:55
+#, kde-format
+msgctxt "@label"
+msgid "Tiles:"
+msgstr ""
+
+#: package/contents/ui/ConfigBackup.qml:57
+#, kde-format
+msgctxt "@action:button"
+msgid "Start Over With the Starter Layout…"
+msgstr ""
+
+#: package/contents/ui/ConfigBackup.qml:67
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Restoring or starting over saves a copy of how things are now in ~/.local/"
+"share/tessera/backups first."
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:53
+#, kde-format
+msgctxt "@label"
+msgid "Open:"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:54
+#, kde-format
+msgctxt "@option:check"
+msgid "Full screen (the panel stays visible)"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:59
+#, kde-format
+msgctxt "@label"
+msgid "Meta key:"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:60
+#, kde-format
+msgctxt "@option:check"
+msgid "Opens Tessera"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:63
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Plasma gives the Meta key to the first launcher it created, whatever the "
+"panel order. This moves Meta from Plasma's “Activate Application Launcher” "
+"to Tessera's own keyboard shortcut; turning it off gives it back. Alt+F1 "
+"still opens the other launcher."
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:72
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Panel button label:"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:78
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Panel icon:"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:89
+#, kde-format
+msgctxt "@item:inlistbox panel icon"
+msgid "Custom…"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:104
+#, kde-format
+msgctxt "@option:check"
+msgid "One-colour version (follows the panel's text colour)"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:109
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Icon colours:"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:113
+#, kde-format
+msgctxt "@item:inlistbox icon colours"
+msgid "Custom"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:146
+#, kde-format
+msgctxt "@action:button icon colour"
+msgid "Back tile…"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:147
+#, kde-format
+msgctxt "@action:button icon colour"
+msgid "Front tile…"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:152
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Menu width snaps to:"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:156
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Whole tile groups"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:157
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Single tile cells"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:163
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Tile arrangement:"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:167
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Automatic (tiles fill gaps)"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:168
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Manual (tiles stay where you drop them)"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:174
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Drag tiles to rearrange them. Drop a tile onto another and hold briefly to "
+"make a folder."
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:182
+#, kde-format
+msgctxt "@option:check"
+msgid "Each Activity has its own tiles"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:185
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Switching Activity switches the tiles. This Activity keeps the tiles you "
+"have now; another Activity starts empty the first time."
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:193
+#, kde-format
+msgctxt "@option:check"
+msgid "Lock the tile layout"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:196
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Tiles and groups can't be moved, resized, unpinned or dropped onto by "
+"accident. Pin to Start and Undo still work. Also in the menu when you right-"
+"click empty space."
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:203
+#, kde-format
+msgctxt "@label"
+msgid "App list:"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:204
+#, kde-format
+msgctxt "@option:check"
+msgid "Start hidden; show it with the menu button"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:211
+#, kde-format
+msgctxt "@option:check"
+msgid "When shown, put it beside the tiles (the menu widens)"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:215
+#, kde-format
+msgctxt "@option:check"
+msgid "Show recently added apps"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:220
+#, kde-format
+msgctxt "@option:check"
+msgid "Show most used apps:"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:227
+#, kde-format
+msgctxt "@label accessible"
+msgid "Number of most used apps"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:233
+#, kde-format
+msgctxt "@label"
+msgid "Apps:"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:234
+#, kde-format
+msgctxt "@option:check"
+msgid "Show unread counts and progress that apps publish"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:240
+#, kde-format
+msgctxt "@option:check"
+msgid "Show an app's recent files when right-clicking it:"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:247
+#, kde-format
+msgctxt "@label accessible"
+msgid "Number of recent files"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:253
+#, kde-format
+msgctxt "@option:check"
+msgid "Show a description under each app's name"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:257
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Letter headings:"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:261
+#, kde-format
+msgctxt "@item:inlistbox letter headings"
+msgid "Start menu style"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:262
+#, kde-format
+msgctxt "@item:inlistbox letter headings"
+msgid "Kickoff style (letter and line)"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:263
+#, kde-format
+msgctxt "@item:inlistbox letter headings"
+msgid "None"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:270
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Show apps as:"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:274
+#, kde-format
+msgctxt "@item:inlistbox app list layout"
+msgid "One A–Z list"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:275
+#, kde-format
+msgctxt "@item:inlistbox app list layout"
+msgid "Categories beside the list (like Kickoff)"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:282
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Mark apps as new for:"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:284
+#, kde-format
+msgctxt "@item:valuesuffix"
+msgid "%1 day"
+msgid_plural "%1 days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: package/contents/ui/ConfigGeneral.qml:296
+#, kde-format
+msgctxt "@title:window"
+msgid "Icon colour"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:34
+#, kde-format
+msgctxt "@item bar spacer"
+msgid "Gap"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:35
+#, kde-format
+msgctxt "@item bar spacer"
+msgid "Stretchy spacer"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:40 package/contents/ui/Rail.qml:533
+#, kde-format
+msgctxt "@action:button"
+msgid "Downloads"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:40 package/contents/ui/Rail.qml:534
+#, kde-format
+msgctxt "@action:button"
+msgid "Music"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:40 package/contents/ui/Rail.qml:535
+#, kde-format
+msgctxt "@action:button"
+msgid "Videos"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:41 package/contents/ui/Rail.qml:536
+#, kde-format
+msgctxt "@action:button"
+msgid "Home"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:41 package/contents/ui/Rail.qml:537
+#, kde-format
+msgctxt "@action:button"
+msgid "Network"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:41 package/contents/ui/Rail.qml:541
+#, kde-format
+msgctxt "@action:button"
+msgid "File manager"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:41
+#, kde-format
+msgctxt "@action:button"
+msgid "Full screen"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:42
+#, kde-format
+msgctxt "@action:button"
+msgid "All apps / menu"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:42
+#, kde-format
+msgctxt "@action:button"
+msgid "Account"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:42 package/contents/ui/Rail.qml:508
+#, kde-format
+msgctxt "@action:button"
+msgid "Places"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:42 package/contents/ui/Rail.qml:517
+#, kde-format
+msgctxt "@action:button"
+msgid "Documents"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:43 package/contents/ui/Rail.qml:524
+#, kde-format
+msgctxt "@action:button"
+msgid "Pictures"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:43 package/contents/ui/Rail.qml:568
+#, kde-format
+msgctxt "@action:button"
+msgid "Settings"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:44 package/contents/ui/Rail.qml:575
+#, kde-format
+msgctxt "@action:button"
+msgid "Power"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:71
+#, kde-format
+msgctxt "@label"
+msgid "Theme"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:76
+#, kde-format
+msgctxt "@label"
+msgid "Bar type:"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:79
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Expanding rail"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:80
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Icons with tooltips"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:81
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Always show names"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:82
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Floating pill"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:83
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Compact bottom strip"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:90
+#, kde-format
+msgctxt "@label"
+msgid "Bar position:"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:93
+#: package/contents/ui/ConfigLayout.qml:130
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Side"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:93
+#: package/contents/ui/ConfigLayout.qml:130
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Bottom"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:93
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Split side and bottom"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:98
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Reorder actions below or right-click the bar and choose Edit bar, then drag. "
+"The All apps / menu button can move but is always shown. Compact mode uses "
+"the bottom edge."
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:103
+#, kde-format
+msgctxt "@label"
+msgid "Actions:"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:128
+#, kde-format
+msgctxt "@label accessible"
+msgid "%1 position"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:131
+#, kde-format
+msgctxt "@item:inlistbox the square where the side and bottom bars meet"
+msgid "Corner"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:139
+#, kde-format
+msgctxt "@action:button"
+msgid "Move %1 up"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:150
+#, kde-format
+msgctxt "@action:button"
+msgid "Move %1 down"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:163
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove %1"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:176
+#, kde-format
+msgctxt "@action:button"
+msgid "Add gap"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:182
+#, kde-format
+msgctxt "@action:button"
+msgid "Add stretchy spacer"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:188
+#, kde-format
+msgctxt "@action:button"
+msgid "Add folder…"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:192
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset actions"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:196
+#, kde-format
+msgctxt "@title:window"
+msgid "Add a Folder to the Bar"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:202
+#, kde-format
+msgctxt "@label"
+msgid "Places panel:"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:203
+#, kde-format
+msgctxt "@option:check"
+msgid "Open beside the tiles instead of over them"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:208
+#, kde-format
+msgctxt "@label"
+msgid "Places panel shows:"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:211
+#, kde-format
+msgctxt "@option:check"
+msgid "Favorites (hidden while empty)"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:212
+#, kde-format
+msgctxt "@option:check"
+msgid "Places (from Dolphin)"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:213
+#, kde-format
+msgctxt "@option:check"
+msgid "Network locations"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:214
+#, kde-format
+msgctxt "@option:check"
+msgid "Drives"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:215
+#, kde-format
+msgctxt "@option:check"
+msgid "Recent files"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:216
+#, kde-format
+msgctxt "@option:check"
+msgid "Frequently used"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:228
+#, kde-format
+msgctxt "@label"
+msgid "Bar icons (px):"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:229
+#, kde-format
+msgctxt "@label"
+msgid "App list icons (px):"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:230
+#, kde-format
+msgctxt "@label"
+msgid "Search result icons (px):"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:231
+#, kde-format
+msgctxt "@label"
+msgid "Bar width (px):"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:232
+#, kde-format
+msgctxt "@label"
+msgid "Bar gaps (px):"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:233
+#, kde-format
+msgctxt "@label"
+msgid "Launcher font size (pt):"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:236
+#, kde-format
+msgctxt "@label"
+msgid "Launcher font family:"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:237
+#, kde-format
+msgctxt "@label accessible"
+msgid "Launcher font family"
+msgstr ""
+
+#: package/contents/ui/ConfigLayout.qml:239
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Theme font"
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:56
+#, kde-format
+msgctxt "@info"
+msgid "Couldn't delete “%1”."
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:56
+#, kde-format
+msgctxt "@info"
+msgid "Deleted “%1”."
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:62
+#, kde-format
+msgctxt "@title:window"
+msgid "Delete Saved Layout?"
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:63
+#, kde-format
+msgctxt "@info"
+msgid "“%1” will be deleted. Your current tiles aren't affected."
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:71
+#, kde-format
+msgctxt "@title:window"
+msgid "Export Saved Layout"
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:74
+#: package/contents/ui/ConfigSavedLayouts.qml:86
+#, kde-format
+msgctxt "@item file type"
+msgid "Tessera layouts and backups (*.json)"
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:84
+#, kde-format
+msgctxt "@title:window"
+msgid "Import a Layout"
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:90
+#, kde-format
+msgctxt "@info"
+msgid "Imported as “%1”."
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:96
+#, kde-format
+msgctxt "@label"
+msgid "Save current layout:"
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:100
+#: package/contents/ui/SaveLayoutPrompt.qml:47
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Name, e.g. Work"
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:111
+#: package/contents/ui/SaveLayoutPrompt.qml:70
+#, kde-format
+msgctxt "@action:button"
+msgid "Replace"
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:111
+#: package/contents/ui/SaveLayoutPrompt.qml:70
+#, kde-format
+msgctxt "@action:button"
+msgid "Save"
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:114
+#, kde-format
+msgctxt "@info"
+msgid "Saved as “%1”."
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:122
+#: package/contents/ui/SaveLayoutPrompt.qml:55
+#, kde-format
+msgctxt "@option:check"
+msgid "Include settings (appearance, bar, app list)"
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:129
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Without settings, a layout is just your tiles, groups and folders. Load one "
+"here or by right-clicking empty space in the menu → Layouts. Ctrl+Z undoes "
+"loading the tiles."
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:136
+#: package/contents/ui/ConfigSavedLayouts.qml:142
+#, kde-format
+msgctxt "@label"
+msgid "Saved layouts:"
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:138
+#, kde-format
+msgctxt "@info"
+msgid "None yet."
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:171
+#, kde-format
+msgctxt "@info"
+msgid "Renamed to “%1”."
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:178
+#, kde-format
+msgctxt "@info"
+msgid "tiles and settings"
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:178
+#, kde-format
+msgctxt "@info"
+msgid "tiles"
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:185
+#, kde-format
+msgctxt "@action:button"
+msgid "Load"
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:188
+#, kde-format
+msgctxt "@info"
+msgid "Loaded “%1”."
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:194
+#, kde-format
+msgctxt "@action:button"
+msgid "Rename"
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:203
+#, kde-format
+msgctxt "@action:button"
+msgid "Export to a file…"
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:216
+#, kde-format
+msgctxt "@action:button"
+msgid "Delete"
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:226
+#, kde-format
+msgctxt "@label"
+msgid "Kickoff:"
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:227
+#, kde-format
+msgctxt "@action:button"
+msgid "Import Kickoff Favourites"
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:241
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Adds Kickoff's favourite apps, files and folders as a new group, in "
+"Kickoff's order. Ones already pinned are skipped, and Kickoff isn't changed."
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:246
+#, kde-format
+msgctxt "@action:button"
+msgid "Import From a File…"
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:255
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Any Tessera backup file can be imported as a layout. Loading saves a copy of "
+"how things are now in ~/.local/share/tessera/backups first."
+msgstr ""
+
+#: package/contents/ui/ConfigSavedLayouts.qml:78
+#, kde-format
+msgctxt "@info"
+msgid "Exported “%1” to %2."
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:42
+#, kde-format
+msgctxt "@title:window"
+msgid "Choose a calendar file"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:43
+#, kde-format
+msgctxt "@item:inlistbox file type"
+msgid "Calendar files (*.ics *.ical *.ifb)"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:53
+#, kde-format
+msgctxt "@label:slider"
+msgid "Tile size:"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:58
+#, kde-format
+msgctxt "@label accessible"
+msgid "Tile size"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:66
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:69
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Back to 100%"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:75
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Makes every tile, folder and group bigger or smaller. The menu keeps the "
+"same number of tile columns."
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:81
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Default tile colour:"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:88
+#, kde-format
+msgctxt "@item:inlistbox tile colour"
+msgid "Clear"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:89
+#, kde-format
+msgctxt "@item:inlistbox tile colour"
+msgid "Clear matte"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:90
+#, kde-format
+msgctxt "@item:inlistbox tile colour"
+msgid "Accent colour"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:91
+#, kde-format
+msgctxt "@item:inlistbox tile colour"
+msgid "None (no background)"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:92
+#, kde-format
+msgctxt "@item:inlistbox tile colour"
+msgid "Custom…"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:111
+#, kde-format
+msgctxt "@info"
+msgid ""
+"For tiles without a colour of their own. Right-click a tile to give it one."
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:117
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Tile style:"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:121
+#, kde-format
+msgctxt "@item:inlistbox tile style"
+msgid "Solid"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:122
+#, kde-format
+msgctxt "@item:inlistbox tile style"
+msgid "Glass"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:123
+#, kde-format
+msgctxt "@item:inlistbox tile style"
+msgid "Matte"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:124
+#, kde-format
+msgctxt "@item:inlistbox tile style"
+msgid "Satin"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:130
+#, kde-format
+msgctxt "@info"
+msgid "Right-click a tile to give it its own style."
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:136
+#, kde-format
+msgctxt "@label:slider"
+msgid "Glass:"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:137
+#, kde-format
+msgctxt "@label:slider glass end"
+msgid "Clear"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:144
+#, kde-format
+msgctxt "@label accessible"
+msgid "Glass clarity, from clear to frosted"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:146
+#, kde-format
+msgctxt "@label:slider glass end"
+msgid "Frosted"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:149
+#, kde-format
+msgctxt "@label:slider"
+msgid "Tile background opacity:"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:154
+#, kde-format
+msgctxt "@label accessible"
+msgid "Tile background opacity"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:162
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Only the tile colour or picture becomes see-through. Icons and names stay "
+"solid."
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:168
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Tile corners:"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:172
+#, kde-format
+msgctxt "@item:inlistbox tile corners"
+msgid "Square"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:173
+#, kde-format
+msgctxt "@item:inlistbox tile corners"
+msgid "Slightly rounded"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:174
+#, kde-format
+msgctxt "@item:inlistbox tile corners"
+msgid "Rounded"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:175
+#, kde-format
+msgctxt "@item:inlistbox tile corners"
+msgid "Very rounded"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:182
+#, kde-format
+msgctxt "@label"
+msgid "App names:"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:183
+#, kde-format
+msgctxt "@option:check"
+msgid "Show the name over the icon (larger icons)"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:188
+#, kde-format
+msgctxt "@option:check"
+msgid "Shade behind the name"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:194
+#, kde-format
+msgctxt "@label"
+msgid "Moving tiles:"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:195
+#, kde-format
+msgctxt "@option:check"
+msgid "Show a faded copy where the tile came from"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:199
+#, kde-format
+msgctxt "@label"
+msgid "Live tiles:"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:200
+#, kde-format
+msgctxt "@option:check"
+msgid "Flip between updates"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:203
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Turned off, live tiles fade instead. With Plasma's animation speed set to "
+"Instant they switch without animation."
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:216
+#, kde-format
+msgctxt "@label"
+msgid "Weather place:"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:217
+#, kde-format
+msgctxt "@info"
+msgid "Not set"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:227
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Search for a city…"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:241
+#, kde-format
+msgctxt "@info"
+msgid "Couldn't search: %1"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:249
+#, kde-format
+msgctxt "@info"
+msgid "No places found"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:268
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Weather comes from Open-Meteo (open-meteo.com). Only the place's coordinates "
+"are sent; searching sends what you type."
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:276
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Temperature:"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:280
+#, kde-format
+msgctxt "@item:inlistbox temperature units"
+msgid "From the region settings"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:281
+#, kde-format
+msgctxt "@item:inlistbox temperature units"
+msgid "Celsius"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:282
+#, kde-format
+msgctxt "@item:inlistbox temperature units"
+msgid "Fahrenheit"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:291
+#, kde-format
+msgctxt "@label"
+msgid "Calendar:"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:292
+#, kde-format
+msgctxt "@option:radio calendar source"
+msgid "Calendar links and files"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:320
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:338
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Calendar link (https or webcal) or .ics file"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:347
+#, kde-format
+msgctxt "@action:button"
+msgid "Choose a file…"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:355
+#, kde-format
+msgctxt "@action:button"
+msgid "Add"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:364
+#, kde-format
+msgctxt "@info"
+msgid "Use an https or webcal link, or an .ics file."
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:370
+#, kde-format
+msgctxt "@info"
+msgid ""
+"In Google Calendar, Outlook or Nextcloud, look for the calendar's private "
+"iCal address. Treat it like a password. Links refresh every 15 minutes; "
+"files when they change."
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:380
+#, kde-format
+msgctxt "@option:radio calendar source"
+msgid "KDE calendars (Akonadi)"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:388
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Uses the calendars set up in KDE's apps (Merkuro, Kontact). Needs the "
+"akonadi-calendar package, and a Tessera built with it."
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:397
+#, kde-format
+msgctxt "@label:listbox"
+msgid "In Dolphin and on the desktop:"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:401
+#, kde-format
+msgctxt "@item:inlistbox right-click entry"
+msgid "Pin to Start"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:402
+#, kde-format
+msgctxt "@item:inlistbox right-click entry"
+msgid "Pin to Tessera"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:409
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Folders open:"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:413
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "In place, pushing tiles down"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:414
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "As a pop-up over the tiles"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:421
+#, kde-format
+msgctxt "@option:check"
+msgid "Allow folders inside folders"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:424
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Subfolders open as a pop-up. Turning this off shows their tiles directly in "
+"the outer folder; nothing is lost."
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:431
+#, kde-format
+msgctxt "@option:check"
+msgid "Show the number of apps on unnamed folders"
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:434
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Right-click a folder and choose Rename to give it a name; the name then "
+"replaces the number."
+msgstr ""
+
+#: package/contents/ui/ConfigTiles.qml:442
+#, kde-format
+msgctxt "@title:window"
+msgid "Default tile colour"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:330
+#, kde-format
+msgctxt "@info %1 a saved layout's name"
+msgid "Loaded “%1”. Ctrl+Z undoes it."
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:360
+#, kde-format
+msgctxt "@info %1 a layout name"
+msgid "Saved as “%1”."
+msgstr ""
+
+#: package/contents/ui/IconChoices.qml:11
+#, kde-format
+msgctxt "@item:inlistbox panel icon"
+msgid "Flipping tile"
+msgstr ""
+
+#: package/contents/ui/IconChoices.qml:13
+#, kde-format
+msgctxt "@item:inlistbox panel icon"
+msgid "Flipping tile (plain)"
+msgstr ""
+
+#: package/contents/ui/IconChoices.qml:15
+#, kde-format
+msgctxt "@item:inlistbox panel icon"
+msgid "Tessera stone"
+msgstr ""
+
+#: package/contents/ui/IconChoices.qml:26
+#, kde-format
+msgctxt "@item:inlistbox icon colours"
+msgid "Graphite & blue"
+msgstr ""
+
+#: package/contents/ui/IconChoices.qml:27
+#, kde-format
+msgctxt "@item:inlistbox icon colours"
+msgid "Theme colours (accent)"
+msgstr ""
+
+#: package/contents/ui/IconChoices.qml:28
+#, kde-format
+msgctxt "@item:inlistbox icon colours"
+msgid "Breeze blue"
+msgstr ""
+
+#: package/contents/ui/IconChoices.qml:29
+#, kde-format
+msgctxt "@item:inlistbox icon colours"
+msgid "Violet & blue"
+msgstr ""
+
+#: package/contents/ui/IconChoices.qml:30
+#, kde-format
+msgctxt "@item:inlistbox icon colours"
+msgid "Sunset"
+msgstr ""
+
+#: package/contents/ui/KickoffImport.qml:14
+#, kde-format
+msgctxt "@info"
+msgid "The tiles can't be changed right now."
+msgstr ""
+
+#: package/contents/ui/KickoffImport.qml:18
+#, kde-format
+msgctxt "@info"
+msgid "Kickoff has no favourites to import."
+msgstr ""
+
+#: package/contents/ui/KickoffImport.qml:19
+#: package/contents/ui/KickoffImport.qml:23
+#, kde-format
+msgctxt "@title group of imported Kickoff favourites"
+msgid "Favourites"
+msgstr ""
+
+#: package/contents/ui/KickoffImport.qml:21
+#, kde-format
+msgctxt "@info"
+msgid "Your Kickoff favourites are all pinned already."
+msgstr ""
+
+#: package/contents/ui/KickoffImport.qml:22
+#, kde-format
+msgctxt "@info"
+msgid "Added %1 Kickoff favourite in a new group, “%2”."
+msgid_plural "Added %1 Kickoff favourites in a new group, “%2”."
+msgstr[0] ""
+msgstr[1] ""
+
+#: package/contents/ui/KickoffImport.qml:25
+#, kde-format
+msgctxt "@info"
+msgid "%1 was already pinned."
+msgid_plural "%1 were already pinned."
+msgstr[0] ""
+msgstr[1] ""
+
+#: package/contents/ui/KickoffImport.qml:27
+#, kde-format
+msgctxt "@info"
+msgid "%1 isn't installed any more."
+msgid_plural "%1 aren't installed any more."
+msgstr[0] ""
+msgstr[1] ""
+
+#: package/contents/ui/KickoffImport.qml:28
+#, kde-format
+msgctxt "@info"
+msgid "Ctrl+Z undoes it."
+msgstr ""
+
+#: package/contents/ui/ListSplitter.qml:18
+#, kde-format
+msgctxt "@info accessible"
+msgid "Resize the app list"
+msgstr ""
+
+#: package/contents/ui/NativeMissing.qml:18
+#, kde-format
+msgctxt "@info"
+msgid "Tessera's native component is the wrong version"
+msgstr ""
+
+#: package/contents/ui/NativeMissing.qml:19
+#, kde-format
+msgctxt "@info"
+msgid "Tessera could not start"
+msgstr ""
+
+#: package/contents/ui/NativeMissing.qml:20
+#, kde-format
+msgctxt "@info"
+msgid "Tessera's native component is not installed"
+msgstr ""
+
+#: package/contents/ui/NativeMissing.qml:22
+#, kde-format
+msgctxt "@info"
+msgid ""
+"This widget needs native API %1, but version %2 is installed. Update both "
+"parts to the same release."
+msgstr ""
+
+#: package/contents/ui/NativeMissing.qml:24
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The interface failed to load. Please report this with the output of "
+"\"journalctl --user -b | grep tessera\"."
+msgstr ""
+
+#: package/contents/ui/NativeMissing.qml:25
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The KDE Store can only install the widget's interface. The compiled part "
+"comes from your distribution's package (for example the AUR package "
+"\"tessera\") or a source build."
+msgstr ""
+
+#: package/contents/ui/NativeMissing.qml:28
+#, kde-format
+msgctxt "@action:button"
+msgid "Installation instructions"
+msgstr ""
+
+#: package/contents/ui/PlacesPanel.qml:38
+#, kde-format
+msgctxt "@title places section"
+msgid "Favorites"
+msgstr ""
+
+#: package/contents/ui/PlacesPanel.qml:39
+#, kde-format
+msgctxt "@title places section"
+msgid "Places"
+msgstr ""
+
+#: package/contents/ui/PlacesPanel.qml:40
+#, kde-format
+msgctxt "@title places section"
+msgid "Network"
+msgstr ""
+
+#: package/contents/ui/PlacesPanel.qml:41
+#, kde-format
+msgctxt "@title places section"
+msgid "Drives"
+msgstr ""
+
+#: package/contents/ui/PlacesPanel.qml:42
+#, kde-format
+msgctxt "@title places section"
+msgid "Recent files"
+msgstr ""
+
+#: package/contents/ui/PlacesPanel.qml:43
+#, kde-format
+msgctxt "@title places section"
+msgid "Frequently used"
+msgstr ""
+
+#: package/contents/ui/PlacesPanel.qml:61
+#, kde-format
+msgctxt "@title places category"
+msgid "Favorites"
+msgstr ""
+
+#: package/contents/ui/PlacesPanel.qml:62
+#, kde-format
+msgctxt "@title places category"
+msgid "Computer"
+msgstr ""
+
+#: package/contents/ui/PlacesPanel.qml:63
+#, kde-format
+msgctxt "@title places category"
+msgid "History"
+msgstr ""
+
+#: package/contents/ui/PlacesPanel.qml:64
+#, kde-format
+msgctxt "@title places category"
+msgid "Frequently used"
+msgstr ""
+
+#: package/contents/ui/PlacesPanel.qml:134
+#, kde-format
+msgctxt "@label accessible"
+msgid "Places"
+msgstr ""
+
+#: package/contents/ui/PlacesPanel.qml:196
+#, kde-format
+msgctxt "@info"
+msgid "No recent files yet"
+msgstr ""
+
+#: package/contents/ui/PlacesPanel.qml:197
+#, kde-format
+msgctxt "@info"
+msgid "Nothing used often yet"
+msgstr ""
+
+#: package/contents/ui/PlacesPanel.qml:198
+#, kde-format
+msgctxt "@info"
+msgid "Nothing here"
+msgstr ""
+
+#: package/contents/ui/PlacesPanel.qml:308
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Safely remove"
+msgstr ""
+
+#: package/contents/ui/PlacesPanel.qml:350
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open containing folder"
+msgstr ""
+
+#: package/contents/ui/PlacesPanel.qml:363
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove from favorites"
+msgstr ""
+
+#: package/contents/ui/PlacesPanel.qml:363
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Add to favorites"
+msgstr ""
+
+#: package/contents/ui/PlacesPanel.qml:371
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Move up"
+msgstr ""
+
+#: package/contents/ui/PlacesPanel.qml:380
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Move down"
+msgstr ""
+
+#: package/contents/ui/PlacesPanel.qml:398
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Safely remove"
+msgstr ""
+
+#: package/contents/ui/PowerUserActions.qml:18
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Apps and software"
+msgstr ""
+
+#: package/contents/ui/PowerUserActions.qml:24
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Power settings"
+msgstr ""
+
+#: package/contents/ui/PowerUserActions.qml:30
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "System information"
+msgstr ""
+
+#: package/contents/ui/PowerUserActions.qml:36
+#, kde-format
+msgctxt "@action:inmenu %1 is the disk tool's name"
+msgid "Disks (%1)"
+msgstr ""
+
+#: package/contents/ui/PowerUserActions.qml:42
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "System Monitor"
+msgstr ""
+
+#: package/contents/ui/PowerUserActions.qml:49
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Terminal"
+msgstr ""
+
+#: package/contents/ui/PowerUserActions.qml:54
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "File manager"
+msgstr ""
+
+#: package/contents/ui/PowerUserActions.qml:60
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Settings"
+msgstr ""
+
+#: package/contents/ui/PowerUserActions.qml:66
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Run…"
+msgstr ""
+
+#: package/contents/ui/PowerUserActions.qml:72 package/contents/ui/Rail.qml:500
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Lock"
+msgstr ""
+
+#: package/contents/ui/PowerUserActions.qml:78
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Sign out…"
+msgstr ""
+
+#: package/contents/ui/PowerUserActions.qml:84 package/contents/ui/Rail.qml:582
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Sleep"
+msgstr ""
+
+#: package/contents/ui/PowerUserActions.qml:90
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Restart…"
+msgstr ""
+
+#: package/contents/ui/PowerUserActions.qml:96
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Shut down…"
+msgstr ""
+
+#: package/contents/ui/Rail.qml:173
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Finish editing bar"
+msgstr ""
+
+#: package/contents/ui/Rail.qml:173
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Edit bar"
+msgstr ""
+
+#: package/contents/ui/Rail.qml:181
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Add gap"
+msgstr ""
+
+#: package/contents/ui/Rail.qml:188
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Add stretchy spacer"
+msgstr ""
+
+#: package/contents/ui/Rail.qml:226
+#, kde-format
+msgctxt "@label accessible"
+msgid "Places and power"
+msgstr ""
+
+#: package/contents/ui/Rail.qml:442
+#, kde-format
+msgctxt "@info bar spacer"
+msgid "Gap"
+msgstr ""
+
+#: package/contents/ui/Rail.qml:442
+#, kde-format
+msgctxt "@info bar spacer"
+msgid "Stretch"
+msgstr ""
+
+#: package/contents/ui/Rail.qml:456
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove spacer"
+msgstr ""
+
+#: package/contents/ui/Rail.qml:471
+#, kde-format
+msgctxt "@action:button"
+msgid "Pinned tiles"
+msgstr ""
+
+#: package/contents/ui/Rail.qml:471
+#, kde-format
+msgctxt "@action:button"
+msgid "All apps"
+msgstr ""
+
+#: package/contents/ui/Rail.qml:472
+#, kde-format
+msgctxt "@action:button"
+msgid "Collapse"
+msgstr ""
+
+#: package/contents/ui/Rail.qml:472
+#, kde-format
+msgctxt "@action:button"
+msgid "Expand"
+msgstr ""
+
+#: package/contents/ui/Rail.qml:499
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Change account settings"
+msgstr ""
+
+#: package/contents/ui/Rail.qml:501
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Sign out"
+msgstr ""
+
+#: package/contents/ui/Rail.qml:502
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Switch user"
+msgstr ""
+
+#: package/contents/ui/Rail.qml:549
+#, kde-format
+msgctxt "@action:button"
+msgid "Exit Full Screen"
+msgstr ""
+
+#: package/contents/ui/Rail.qml:549
+#, kde-format
+msgctxt "@action:button"
+msgid "Full Screen"
+msgstr ""
+
+#: package/contents/ui/Rail.qml:583
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Hibernate"
+msgstr ""
+
+#: package/contents/ui/Rail.qml:584
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Restart"
+msgstr ""
+
+#: package/contents/ui/Rail.qml:585
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Shut down"
+msgstr ""
+
+#: package/contents/ui/SaveLayoutPrompt.qml:40
+#, kde-format
+msgctxt "@title"
+msgid "Save Current Layout"
+msgstr ""
+
+#: package/contents/ui/SaveLayoutPrompt.qml:59
+#, kde-format
+msgctxt "@info"
+msgid "Replaces the saved layout with this name."
+msgstr ""
+
+#: package/contents/ui/SaveLayoutPrompt.qml:75
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr ""
+
+#: package/contents/ui/SearchField.qml:32
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Type to search"
+msgstr ""
+
+#: package/contents/ui/SearchField.qml:33
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Search apps, files and settings"
+msgstr ""
+
+#: package/contents/ui/SearchField.qml:38
+#, kde-format
+msgctxt "@info accessible %1 is a search result"
+msgid "Top result: %1. Press Enter to open, Down for more"
+msgstr ""
+
+#: package/contents/ui/SearchView.qml:59
+#, kde-format
+msgctxt "@label accessible"
+msgid "Search results"
+msgstr ""
+
+#: package/contents/ui/SearchView.qml:98
+#, kde-format
+msgctxt "@info accessible result, subtitle"
+msgid "%1, %2"
+msgstr ""
+
+#: package/contents/ui/SearchView.qml:139
+#, kde-format
+msgctxt "@info"
+msgid "No results"
+msgstr ""
+
+#: package/contents/ui/TileArea.qml:148
+#, kde-format
+msgctxt "@label accessible"
+msgid "Tiles"
+msgstr ""
+
+#: package/contents/ui/TileArea.qml:210
+#, kde-format
+msgctxt "@info"
+msgid "Layout is locked. Unlock it by right-clicking empty space."
+msgstr ""
+
+#: package/contents/ui/TileArea.qml:977
+#, kde-format
+msgctxt "@title:window"
+msgid "Tile Colour"
+msgstr ""
+
+#: package/contents/ui/TileArea.qml:987
+#, kde-format
+msgctxt "@title:window"
+msgid "Choose a Tile Background"
+msgstr ""
+
+#: package/contents/ui/TileArea.qml:988
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Images (*.png *.jpg *.jpeg *.webp *.svg *.bmp *.gif)"
+msgstr ""
+
+#: package/contents/ui/TileArea.qml:1074 package/contents/ui/TileArea.qml:1344
+#: package/contents/ui/TileArea.qml:1362
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Name group"
+msgstr ""
+
+#: package/contents/ui/TileArea.qml:1283
+#, kde-format
+msgctxt "@info accessible"
+msgid "Group %1, press to rename"
+msgstr ""
+
+#: package/contents/ui/TileArea.qml:1284
+#, kde-format
+msgctxt "@info accessible"
+msgid "Unnamed group, press to name it"
+msgstr ""
+
+#: package/contents/ui/TileArea.qml:1381
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Rename group…"
+msgstr ""
+
+#: package/contents/ui/TileArea.qml:1388
+#, kde-format
+msgctxt "@title:menu"
+msgid "Group width"
+msgstr ""
+
+#: package/contents/ui/TileArea.qml:1399
+#, kde-format
+msgctxt "@action:inmenu group width"
+msgid "%1 tile (default)"
+msgid_plural "%1 tiles (default)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: package/contents/ui/TileArea.qml:1400
+#, kde-format
+msgctxt "@action:inmenu group width"
+msgid "%1 tile"
+msgid_plural "%1 tiles"
+msgstr[0] ""
+msgstr[1] ""
+
+#: package/contents/ui/TileArea.qml:1467
+#, kde-format
+msgctxt "@label accessible"
+msgid "Folder"
+msgstr ""
+
+#: package/contents/ui/TileArea.qml:1477
+#, kde-format
+msgctxt "@action:button"
+msgid "Back"
+msgstr ""
+
+#: package/contents/ui/TileArea.qml:1488
+#, kde-format
+msgctxt "@title folder without a name"
+msgid "Folder"
+msgstr ""
+
+#: package/contents/ui/TileArea.qml:1492
+#, kde-format
+msgctxt "@action:button"
+msgid "Close folder"
+msgstr ""
+
+#: package/contents/ui/TileArea.qml:1582
+#, kde-format
+msgctxt "@info"
+msgid "Unnamed group"
+msgstr ""
+
+#: package/contents/ui/TileArea.qml:1605
+#, kde-format
+msgctxt "@info"
+msgid "No tiles yet"
+msgstr ""
+
+#: package/contents/ui/TileArea.qml:1606
+#, kde-format
+msgctxt "@info"
+msgid "Right-click an app or a search result and choose \"Pin to Start\"."
+msgstr ""
+
+#: package/contents/ui/TileArea.qml:1629
+#, kde-format
+msgctxt "@info"
+msgid "This layout was saved by a newer version of Tessera and is read-only."
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:103
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Rename folder…"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:116
+#, kde-format
+msgctxt "@title:menu"
+msgid "Arrange tiles"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:121
+#, kde-format
+msgctxt "@action:inmenu folder arrangement"
+msgid "Same as the rest of the menu"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:122
+#, kde-format
+msgctxt "@action:inmenu folder arrangement"
+msgid "Automatic"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:123
+#, kde-format
+msgctxt "@action:inmenu folder arrangement"
+msgid "Manual"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:142
+#, kde-format
+msgctxt "@title:menu"
+msgid "Folder width"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:151
+#, kde-format
+msgctxt "@action:inmenu folder width"
+msgid "Same as the group"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:163
+#, kde-format
+msgctxt "@action:inmenu folder width"
+msgid "%1 tile"
+msgid_plural "%1 tiles"
+msgstr[0] ""
+msgstr[1] ""
+
+#: package/contents/ui/TileContextMenu.qml:178
+#, kde-format
+msgctxt "@title:menu"
+msgid "Folder height"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:187
+#, kde-format
+msgctxt "@action:inmenu folder height"
+msgid "Fit the tiles"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:199
+#, kde-format
+msgctxt "@action:inmenu folder height"
+msgid "%1 row"
+msgid_plural "%1 rows"
+msgstr[0] ""
+msgstr[1] ""
+
+#: package/contents/ui/TileContextMenu.qml:217
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Turn live tile off"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:217
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Turn live tile on"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:227
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Show name"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:227
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Hide name"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:245
+#, kde-format
+msgctxt "@title:menu"
+msgid "Move to folder"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:254
+#, kde-format
+msgctxt "@action:inmenu folder without a name, %1 its number"
+msgid "Folder %1"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:268
+#, kde-format
+msgctxt "@title:menu"
+msgid "Resize"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:272
+#, kde-format
+msgctxt "@action:inmenu tile size"
+msgid "Small"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:273
+#, kde-format
+msgctxt "@action:inmenu tile size"
+msgid "Medium"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:274
+#, kde-format
+msgctxt "@action:inmenu tile size"
+msgid "Wide"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:275
+#, kde-format
+msgctxt "@action:inmenu tile size"
+msgid "Large"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:291
+#, kde-format
+msgctxt "@title:menu"
+msgid "Colour"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:295
+#, kde-format
+msgctxt "@action:inmenu tile colour, %1 = the default's name"
+msgid "Default (%1)"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:303
+#, kde-format
+msgctxt "@action:inmenu tile colour"
+msgid "Accent colour"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:310
+#, kde-format
+msgctxt "@action:inmenu tile colour"
+msgid "Clear"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:328
+#, kde-format
+msgctxt "@action:inmenu tile colour"
+msgid "Clear matte"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:346
+#, kde-format
+msgctxt "@action:inmenu tile colour"
+msgid "None (no background)"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:366
+#, kde-format
+msgctxt "@action:inmenu tile colour"
+msgid "Red"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:367
+#, kde-format
+msgctxt "@action:inmenu tile colour"
+msgid "Orange"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:368
+#, kde-format
+msgctxt "@action:inmenu tile colour"
+msgid "Gold"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:369
+#, kde-format
+msgctxt "@action:inmenu tile colour"
+msgid "Green"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:370
+#, kde-format
+msgctxt "@action:inmenu tile colour"
+msgid "Teal"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:371
+#, kde-format
+msgctxt "@action:inmenu tile colour"
+msgid "Blue"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:372
+#, kde-format
+msgctxt "@action:inmenu tile colour"
+msgid "Purple"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:373
+#, kde-format
+msgctxt "@action:inmenu tile colour"
+msgid "Pink"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:374
+#, kde-format
+msgctxt "@action:inmenu tile colour"
+msgid "Slate"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:375
+#, kde-format
+msgctxt "@action:inmenu tile colour"
+msgid "Midnight"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:400
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Custom colour…"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:414
+#: package/contents/ui/TileContextMenu.qml:416
+#, kde-format
+msgctxt "@item tile colour"
+msgid "Accent colour"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:414
+#, kde-format
+msgctxt "@item tile colour"
+msgid "Clear"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:415
+#, kde-format
+msgctxt "@item tile colour"
+msgid "Clear matte"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:415
+#, kde-format
+msgctxt "@item tile colour"
+msgid "None"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:422
+#, kde-format
+msgctxt "@title:menu tile look"
+msgid "Style"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:426
+#, kde-format
+msgctxt "@action:inmenu tile style"
+msgid "Same as the rest of the menu"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:427
+#, kde-format
+msgctxt "@action:inmenu tile style"
+msgid "Solid"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:428
+#, kde-format
+msgctxt "@action:inmenu tile style"
+msgid "Glass"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:429
+#, kde-format
+msgctxt "@action:inmenu tile style"
+msgid "Matte"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:430
+#, kde-format
+msgctxt "@action:inmenu tile style"
+msgid "Satin"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:443
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Change background image…"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:444
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Background image…"
+msgstr ""
+
+#: package/contents/ui/TileContextMenu.qml:449
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove background image"
+msgstr ""
+
+#: package/contents/ui/Tile.qml:119
+#, kde-format
+msgctxt "@info accessible folder tile"
+msgid "Folder %2, %1 tile"
+msgid_plural "Folder %2, %1 tiles"
+msgstr[0] ""
+msgstr[1] ""
+
+#: package/contents/ui/Tile.qml:120
+#, kde-format
+msgctxt "@info accessible unnamed folder tile"
+msgid "Folder, %1 tile"
+msgid_plural "Folder, %1 tiles"
+msgstr[0] ""
+msgstr[1] ""
+
+#: package/contents/ui/Tile.qml:121
+#, kde-format
+msgctxt "@info accessible tile"
+msgid "%1, not installed"
+msgstr ""
+
+#: package/contents/ui/Tile.qml:123
+#, kde-format
+msgctxt "@info accessible live tile badge"
+msgid "%1 new item"
+msgid_plural "%1 new items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: package/contents/ui/Tile.qml:489
+#, kde-format
+msgctxt "@label folder tile"
+msgid "%1 app"
+msgid_plural "%1 apps"
+msgstr[0] ""
+msgstr[1] ""
+
+#: package/contents/ui/Tile.qml:490
+#, kde-format
+msgctxt "@info:status"
+msgid "Not installed"
+msgstr ""
+
+#: package/contents/ui/Tile.qml:505
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Folder name"
+msgstr ""
+
+#: package/contents/ui/Tile.qml:507
+#, kde-format
+msgctxt "@label accessible"
+msgid "Folder name"
+msgstr ""
+
+#: src/core/backup.cpp:88 src/services/backupfile.cpp:50
+#, kde-format
+msgctxt "@info"
+msgid "The file is too large to be a Tessera backup."
+msgstr ""
+
+#: src/core/backup.cpp:91
+#, kde-format
+msgctxt "@info"
+msgid "The file isn't a Tessera backup (not valid JSON)."
+msgstr ""
+
+#: src/core/backup.cpp:93
+#, kde-format
+msgctxt "@info"
+msgid "The file isn't a Tessera backup."
+msgstr ""
+
+#: src/core/backup.cpp:95
+#, kde-format
+msgctxt "@info"
+msgid "The file isn't a Tessera backup (no version)."
+msgstr ""
+
+#: src/core/backup.cpp:96
+#, kde-format
+msgctxt "@info"
+msgid "This backup was made by a newer version of Tessera."
+msgstr ""
+
+#: src/core/backup.cpp:97
+#, kde-format
+msgctxt "@info"
+msgid "The backup has no layout."
+msgstr ""
+
+#: src/core/backup.cpp:101
+#, kde-format
+msgctxt "@info"
+msgid "The layout in this backup was made by a newer version of Tessera."
+msgstr ""
+
+#: src/core/backup.cpp:103
+#, kde-format
+msgctxt "@info %1 what is wrong (technical)"
+msgid "The layout in this backup is damaged: %1"
+msgstr ""
+
+#: src/platform/appsmodel.cpp:146
+#, kde-format
+msgctxt "@title app category"
+msgid "Lost & Found"
+msgstr ""
+
+#: src/providers/calendar.cpp:90 src/providers/calendar.cpp:138
+#, kde-format
+msgid "Today"
+msgstr ""
+
+#: src/providers/calendar.cpp:91
+#, kde-format
+msgid "Tomorrow"
+msgstr ""
+
+#: src/providers/calendar.cpp:101
+#, kde-format
+msgid "Until %1"
+msgstr ""
+
+#: src/providers/calendar.cpp:104
+#, kde-format
+msgid "%1, all day"
+msgstr ""
+
+#: src/providers/calendar.cpp:112
+#, kde-format
+msgid "Now, until %1"
+msgstr ""
+
+#: src/providers/calendar.cpp:115
+#, kde-format
+msgid "%1, %2"
+msgstr ""
+
+#: src/providers/calendar.cpp:117
+#, kde-format
+msgid "%1, %2 – %3"
+msgstr ""
+
+#: src/providers/calendar.cpp:125 src/providers/calendar.cpp:152
+#, kde-format
+msgid "Calendar"
+msgstr ""
+
+#: src/providers/calendar.cpp:125
+#, kde-format
+msgid "No events in the next 7 days"
+msgstr ""
+
+#: src/providers/calendar.cpp:130 src/providers/calendar.cpp:140
+#, kde-format
+msgid "(No title)"
+msgstr ""
+
+#: src/providers/calendar.cpp:142
+#, kde-format
+msgid "Coming up"
+msgstr ""
+
+#: src/providers/media.cpp:44
+#, kde-format
+msgid "Paused"
+msgstr ""
+
+#: src/providers/media.cpp:44
+#, kde-format
+msgid "Paused in %1"
+msgstr ""
+
+#: src/providers/providers.cpp:164
+#, kde-format
+msgid "Weather"
+msgstr ""
+
+#: src/providers/providers.cpp:166
+#, kde-format
+msgid "Choose a place in Tessera's settings"
+msgstr ""
+
+#: src/providers/providers.cpp:556
+#, kde-format
+msgid "Loading KDE calendars…"
+msgstr ""
+
+#: src/providers/providers.cpp:559
+#, kde-format
+msgid "No calendars set up in KDE. Add one in Merkuro or KOrganizer"
+msgstr ""
+
+#: src/providers/providers.cpp:562
+#, kde-format
+msgid "KDE calendars aren't available (Akonadi didn't start)"
+msgstr ""
+
+#: src/providers/providers.cpp:572
+#, kde-format
+msgid "KDE calendars need akonadi-calendar"
+msgstr ""
+
+#: src/providers/providers.cpp:575
+#, kde-format
+msgid "Add a calendar link or file in Tessera's settings"
+msgstr ""
+
+#: src/providers/weather.cpp:83
+#, kde-format
+msgid "Clear"
+msgstr ""
+
+#: src/providers/weather.cpp:84
+#, kde-format
+msgid "Mostly clear"
+msgstr ""
+
+#: src/providers/weather.cpp:85
+#, kde-format
+msgid "Partly cloudy"
+msgstr ""
+
+#: src/providers/weather.cpp:86
+#, kde-format
+msgid "Overcast"
+msgstr ""
+
+#: src/providers/weather.cpp:87
+#, kde-format
+msgid "Fog"
+msgstr ""
+
+#: src/providers/weather.cpp:88
+#, kde-format
+msgid "Drizzle"
+msgstr ""
+
+#: src/providers/weather.cpp:89
+#, kde-format
+msgid "Freezing drizzle"
+msgstr ""
+
+#: src/providers/weather.cpp:90
+#, kde-format
+msgid "Light rain"
+msgstr ""
+
+#: src/providers/weather.cpp:91
+#, kde-format
+msgid "Rain"
+msgstr ""
+
+#: src/providers/weather.cpp:92
+#, kde-format
+msgid "Heavy rain"
+msgstr ""
+
+#: src/providers/weather.cpp:93
+#, kde-format
+msgid "Freezing rain"
+msgstr ""
+
+#: src/providers/weather.cpp:94
+#, kde-format
+msgid "Light snow"
+msgstr ""
+
+#: src/providers/weather.cpp:95
+#, kde-format
+msgid "Snow"
+msgstr ""
+
+#: src/providers/weather.cpp:96
+#, kde-format
+msgid "Rain showers"
+msgstr ""
+
+#: src/providers/weather.cpp:97
+#, kde-format
+msgid "Snow showers"
+msgstr ""
+
+#: src/providers/weather.cpp:98
+#, kde-format
+msgid "Thunderstorm"
+msgstr ""
+
+#: src/providers/weather.cpp:99
+#, kde-format
+msgid "Thunderstorm with hail"
+msgstr ""
+
+#: src/providers/weather.cpp:100
+#, kde-format
+msgid "Unknown"
+msgstr ""
+
+#: src/providers/weather.cpp:130
+#, kde-format
+msgid "H %1  L %2"
+msgstr ""
+
+#: src/providers/weather.cpp:150
+#, kde-format
+msgid "Next days"
+msgstr ""
+
+#: src/services/backupfile.cpp:32 src/services/backupfile.cpp:35
+#: src/services/savedlayouts.cpp:64 src/services/savedlayouts.cpp:67
+#, kde-format
+msgctxt "@info"
+msgid "Couldn't write %1: %2"
+msgstr ""
+
+#: src/services/backupfile.cpp:41
+#, kde-format
+msgctxt "@info"
+msgid "Backups can only be saved to a local file."
+msgstr ""
+
+#: src/services/backupfile.cpp:48
+#, kde-format
+msgctxt "@info"
+msgid "Backups can only be read from a local file."
+msgstr ""
+
+#: src/services/backupfile.cpp:51 src/services/savedlayouts.cpp:51
+#, kde-format
+msgctxt "@info"
+msgid "Couldn't open %1: %2"
+msgstr ""
+
+#: src/services/pinservice.cpp:56
+#, kde-format
+msgctxt "@info"
+msgid "Open Tessera once first, so it knows which menu to pin to."
+msgstr ""
+
+#: src/services/pinservice.cpp:60
+#, kde-format
+msgctxt "@info"
+msgid "Nothing could be pinned (not an app, file, folder or web address)."
+msgstr ""
+
+#: src/services/savedlayouts.cpp:47
+#, kde-format
+msgctxt "@info"
+msgid "The file is too large to be a Tessera layout."
+msgstr ""
+
+#: src/services/savedlayouts.cpp:120
+#, kde-format
+msgctxt "@item default name of a saved layout"
+msgid "Layout"
+msgstr ""
+
+#: src/services/savedlayouts.cpp:138 src/services/savedlayouts.cpp:168
+#, kde-format
+msgctxt "@info"
+msgid "Give the layout a name."
+msgstr ""
+
+#: src/services/savedlayouts.cpp:139 src/services/savedlayouts.cpp:169
+#, kde-format
+msgctxt "@info"
+msgid "The name is too long."
+msgstr ""
+
+#: src/services/savedlayouts.cpp:144
+#, kde-format
+msgctxt "@info"
+msgid "The layout couldn't be saved: %1"
+msgstr ""
+
+#: src/services/savedlayouts.cpp:147 src/services/savedlayouts.cpp:205
+#, kde-format
+msgctxt "@info"
+msgid "You have %1 saved layouts already. Delete one first."
+msgstr ""
+
+#: src/services/savedlayouts.cpp:158 src/services/savedlayouts.cpp:172
+#: src/services/savedlayouts.cpp:191
+#, kde-format
+msgctxt "@info"
+msgid "There's no such saved layout."
+msgstr ""
+
+#: src/services/savedlayouts.cpp:171
+#, kde-format
+msgctxt "@info"
+msgid "There's already a layout called %1."
+msgstr ""
+
+#: src/services/savedlayouts.cpp:190
+#, kde-format
+msgctxt "@info"
+msgid "Layouts can only be exported to a local file."
+msgstr ""
+
+#: src/services/savedlayouts.cpp:201
+#, kde-format
+msgctxt "@info"
+msgid "Layouts can only be imported from a local file."
+msgstr ""
+
+#: src/services/tilemodel.cpp:30
+#, kde-format
+msgctxt "@title starter tile group"
+msgid "Productivity"
+msgstr ""
+
+#: src/services/tilemodel.cpp:31
+#, kde-format
+msgctxt "@title starter tile group"
+msgid "Web"
+msgstr ""
+
+#: src/services/tilemodel.cpp:32
+#, kde-format
+msgctxt "@title starter tile group"
+msgid "Media"
+msgstr ""
+
+#: src/services/tilemodel.cpp:127
+#, kde-format
+msgctxt "@label live tile name"
+msgid "Clock"
+msgstr ""
+
+#: src/services/tilemodel.cpp:130
+#, kde-format
+msgctxt "@label live tile name"
+msgid "Weather"
+msgstr ""
+
+#: src/services/tilemodel.cpp:133
+#, kde-format
+msgctxt "@label live tile name"
+msgid "Calendar"
+msgstr ""
+
+#: src/services/tilemodel.cpp:136
+#, kde-format
+msgctxt "@label live tile name"
+msgid "Now playing"
+msgstr ""

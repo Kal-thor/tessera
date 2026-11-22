@@ -1,0 +1,11 @@
+build/
+*.user
+spikes/002-tile-dnd/out.txt
+
+# Local only (not published): working notes about the developer's own machine,
+# throwaway experiments, design previews for the chat tool, a layout-specific helper
+docs/HANDOFF.md
+docs/M1-TESTING.md
+spikes/
+design/icon/*.html
+tools/dragtest.py

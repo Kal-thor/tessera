@@ -1,0 +1,17 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "io.github.kal_thor.tessera",
+    "Name": "Tessera",
+    "Description": "Tile-based start menu with live tiles",
+    "Category": "Application Launchers",
+    "Icon": "io.github.kal_thor.tessera",
+    "License": "GPL-2.0-or-later",
+    "Version": "0.1.0",
+    "Website": "https://github.com/Kal-thor/tessera",
+    "Authors": [{ "Name": "Tessera contributors" }],
+    "EnabledByDefault": true
+  },
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "X-Plasma-Provides": ["org.kde.plasma.launchermenu"]
+}

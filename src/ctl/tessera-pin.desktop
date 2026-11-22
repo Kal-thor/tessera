@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Service
+MimeType=all/all;
+Actions=pinToStart;
+X-KDE-Priority=TopLevel
+
+[Desktop Action pinToStart]
+Name=Pin to Start
+Icon=pin
+Exec=tessera-ctl pin %U

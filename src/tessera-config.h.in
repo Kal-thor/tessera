@@ -1,0 +1,7 @@
+#pragma once
+#define TESSERA_VERSION "@PROJECT_VERSION@"
+#define TESSERA_PLUGIN_ID "@TESSERA_PLUGIN_ID@"
+#define TESSERA_NATIVE_API @TESSERA_NATIVE_API@
+// KDE calendars (Akonadi) for the calendar tile: only tessera-providers links Akonadi;
+// plasmashell just learns that the choice is available
+#cmakedefine TESSERA_HAVE_AKONADI

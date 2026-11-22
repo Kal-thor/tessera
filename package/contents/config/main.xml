@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <!-- Which layout file this widget uses (~/.local/share/tessera/layouts/<id>.json); generated on first run -->
+    <entry name="layoutId" type="String"><default></default></entry>
+    <!-- panel icon: a built-in id (IconChoices.qml) or "custom" = `icon` (theme name or picture file) -->
+    <entry name="buttonIcon" type="String"><default>flip</default></entry>
+    <!-- optional text beside the panel icon (horizontal panels; up to 30 characters) -->
+    <!-- the Meta key opens Tessera (Meta moves from Plasma's launcher action to this widget's shortcut; off by default) -->
+    <entry name="metaKeyOpens" type="Bool"><default>false</default></entry>
+    <entry name="buttonLabel" type="String"><default></default></entry>
+    <entry name="buttonIconSymbolic" type="Bool"><default>false</default></entry>
+    <!-- flipping tile colours: a preset id (IconChoices.qml) or "custom" = "#back,#front" -->
+    <entry name="buttonIconPalette" type="String"><default>graphite</default></entry>
+    <entry name="buttonIconColors" type="String"><default></default></entry>
+    <entry name="icon" type="String"><default></default></entry>
+    <!-- "group": width snaps to whole 6-cell tile groups; "cell": to single small-tile cells -->
+    <entry name="snapUnit" type="String"><default>group</default></entry>
+    <!-- Start with only the tiles; the menu button (top of the rail) shows the app list -->
+    <entry name="appListHidden" type="Bool"><default>false</default></entry>
+    <!-- with appListHidden: open the list beside the tiles (the menu widens) instead of over them -->
+    <entry name="appListShare" type="Bool"><default>false</default></entry>
+    <!-- open Places beside the tiles instead of over them -->
+    <!-- Internal: the menu is too wide to keep room for the sliding column (it opens over the
+         tiles). Saved because the saved popup width only makes sense together with it. -->
+    <entry name="wideMenu" type="Bool"><default>false</default></entry>
+    <entry name="placesShare" type="Bool"><default>false</default></entry>
+    <!-- "auto": tiles reflow to fill gaps; "manual": tiles stay where dropped, gaps allowed -->
+    <entry name="tilePlacement" type="String"><default>auto</default></entry>
+    <entry name="showRecentlyAdded" type="Bool"><default>true</default></entry>
+    <entry name="showMostUsed" type="Bool"><default>true</default></entry>
+    <entry name="mostUsedCount" type="Int"><default>6</default><min>1</min><max>15</max></entry>
+    <!-- Tile appearance. Opacity applies to the tile background (colour or picture), in percent -->
+    <!-- Tile size in percent (all tiles, folders and groups) -->
+    <entry name="tileScale" type="Int"><default>100</default><min>70</min><max>150</max></entry>
+    <!-- solid | glass | matte | satin; tiles can override it -->
+    <!-- Bar placement and typography: zero sizes keep the existing theme defaults. -->
+    <entry name="barMode" type="String"><default>expanding</default></entry>
+    <entry name="barPlacement" type="String"><default>left</default></entry>
+    <entry name="barLayout" type="String"><default></default></entry>
+    <entry name="railIconSize" type="Int"><default>0</default><min>0</min><max>64</max></entry>
+    <entry name="appIconSize" type="Int"><default>0</default><min>0</min><max>64</max></entry>
+    <entry name="searchIconSize" type="Int"><default>0</default><min>0</min><max>64</max></entry>
+    <entry name="railWidth" type="Int"><default>0</default><min>0</min><max>120</max></entry>
+    <entry name="railGap" type="Int"><default>0</default><min>0</min><max>24</max></entry>
+    <entry name="launcherFontSize" type="Int"><default>0</default><min>0</min><max>32</max></entry>
+    <entry name="launcherFontFamily" type="String"><default></default></entry>
+    <!-- Places panel: sections shown, and the user's favourites (URLs, validated on load) -->
+    <!-- popup position: hover gap px away from the panel (the popup's public margin) -->
+    <entry name="launcherFloat" type="Bool"><default>false</default></entry>
+    <entry name="launcherFloatGap" type="Int"><default>8</default><min>0</min><max>48</max></entry>
+    <entry name="placesSections" type="String"><default>favorites,places,network,devices,recent,frequent</default></entry>
+    <entry name="placesFavorites" type="StringList"><default></default></entry>
+    <!-- Launcher look: "theme" (Plasma's frame) or "custom" (Tessera draws it) -->
+    <entry name="launcherBackground" type="String"><default>theme</default></entry>
+    <entry name="launcherStyle" type="String"><default>solid</default></entry>  <!-- solid|glass|matte|satin|clear -->
+    <entry name="launcherColor" type="String"><default></default></entry>       <!-- "" = theme background -->
+    <entry name="launcherOpacity" type="Int"><default>95</default><min>20</min><max>100</max></entry>
+    <entry name="launcherRadius" type="Int"><default>12</default><min>0</min><max>40</max></entry>
+    <entry name="launcherImage" type="String"><default></default></entry>       <!-- absolute local path -->
+    <entry name="launcherBlur" type="Bool"><default>true</default></entry>
+    <entry name="launcherShadow" type="Bool"><default>true</default></entry>
+    <entry name="railColor" type="String"><default></default></entry>           <!-- "" = no own background -->
+    <entry name="railOpacity" type="Int"><default>60</default><min>0</min><max>100</max></entry>
+    <entry name="listColor" type="String"><default></default></entry>
+    <entry name="listOpacity" type="Int"><default>60</default><min>0</min><max>100</max></entry>
+    <entry name="searchRadius" type="Int"><default>-1</default><min>-1</min><max>40</max></entry>  <!-- -1 = theme -->
+    <entry name="searchColor" type="String"><default></default></entry>
+    <entry name="highlightColor" type="String"><default></default></entry>      <!-- "" = theme -->
+    <!-- Buttons and rows: "theme" (Plasma's frames) | "tessera" (Tessera draws hover and
+         selection; fewer items, so the menu opens faster) -->
+    <entry name="controlStyle" type="String"><default>theme</default></entry>
+    <entry name="showBadges" type="Bool"><default>true</default></entry>
+    <entry name="showRecentFiles" type="Bool"><default>true</default></entry>
+    <entry name="recentFilesCount" type="Int"><default>5</default><min>1</min><max>15</max></entry>
+    <entry name="fullScreen" type="Bool"><default>false</default></entry>
+    <entry name="layoutPerActivity" type="Bool"><default>false</default></entry>
+    <entry name="activityLayouts" type="StringList"><default></default></entry>  <!-- activityId=layoutId, per machine -->
+    <entry name="layoutLocked" type="Bool"><default>false</default></entry>  <!-- Lock layout -->
+    <entry name="tileFocusStyle" type="String"><default>tessera</default></entry>  <!-- tessera | theme -->
+    <!-- tiles without their own colour: clear | clearmatte | accent | none | #rrggbb -->
+    <entry name="tileColor" type="String"><default>clear</default></entry>
+    <entry name="tileStyle" type="String"><default>solid</default></entry>
+    <!-- glass tiles: 0 = clear … 100 = frosted -->
+    <entry name="glassClarity" type="Int"><default>30</default><min>0</min><max>100</max></entry>
+    <!-- the Dolphin/desktop right-click entry: "start" (Pin to Start) or "tessera" -->
+    <entry name="pinLabel" type="String"><default>start</default></entry>
+    <entry name="tileOpacity" type="Int"><default>100</default><min>20</min><max>100</max></entry>
+    <!-- "square" | "small" | "medium" | "large" -->
+    <entry name="tileCorners" type="String"><default>square</default></entry>
+    <!-- Bigger icon with the name drawn over its lower part -->
+    <entry name="tileLabelOverlay" type="Bool"><default>false</default></entry>
+    <!-- With names over icons: soft band in the tile colour behind the name -->
+    <entry name="tileLabelBand" type="Bool"><default>true</default></entry>
+    <!-- Live tiles flip between frames (off = cross-fade; system "Instant" animations = no animation) -->
+    <!-- All apps: descriptions under names; letter headings start | kickoff | none; list | categories -->
+    <entry name="appDescriptions" type="Bool"><default>false</default></entry>
+    <entry name="appSections" type="String"><default>start</default></entry>
+    <entry name="appListView" type="String"><default>list</default></entry>
+    <!-- the always-shown list's width in px (dragged with the bar beside it); 0 = standard -->
+    <entry name="appListWidth" type="Int"><default>0</default></entry>
+    <entry name="liveFlip" type="Bool"><default>true</default></entry>
+    <!-- while dragging, a faded copy stays where the tile came from -->
+    <entry name="dragGhost" type="Bool"><default>true</default></entry>
+    <!-- Weather tile: a place found with the city search (Open-Meteo), units auto|metric|imperial -->
+    <entry name="weatherName" type="String"><default></default></entry>
+    <entry name="weatherLatitude" type="Double"><default>999</default></entry>
+    <entry name="weatherLongitude" type="Double"><default>999</default></entry>
+    <entry name="weatherUnits" type="String"><default>auto</default></entry>
+    <!-- Calendar tile: "ics" (links and files below) or "akonadi" (KDE calendars) -->
+    <entry name="calendarBackend" type="String"><default>ics</default></entry>
+    <!-- https/webcal links or absolute .ics paths. Private links work like passwords. -->
+    <entry name="calendarSources" type="StringList"><default></default></entry>
+    <!-- Unnamed folders show how many apps they hold -->
+    <entry name="folderShowCount" type="Bool"><default>true</default></entry>
+    <!-- "inline": a folder opens in place, pushing tiles down; "popup": over the tiles -->
+    <entry name="folderOpenMode" type="String"><default>inline</default></entry>
+    <!-- Folders inside folders (subfolders open as a pop-up) -->
+    <entry name="nestedFolders" type="Bool"><default>false</default></entry>
+    <entry name="newAppDays" type="Int"><default>7</default></entry>
+  </group>
+</kcfg>

@@ -1,0 +1,20 @@
+// SPDX-FileCopyrightText: 2026 Tessera contributors
+// SPDX-License-Identifier: GPL-2.0-or-later
+#pragma once
+
+#include <QList>
+#include <QString>
+#include <QStringList>
+#include <QUrl>
+
+namespace Tessera::Ctl
+{
+// tessera-ctl pin arguments → URLs Tessera understands: existing paths (relative to `cwd`)
+// become file URLs, http(s)/file URLs stay, app ids become applications:<id>.desktop.
+// Any argument that's none of these makes the whole call fail with a reason.
+QList<QUrl> pinUrls(const QStringList &args, const QString &cwd, QString *error);
+// The Dolphin/desktop right-click entry (KIO service menu) in `dir`: label "start" →
+// "Pin to Start", "tessera" → "Pin to Tessera". Written only when it changes; executable,
+// as KIO requires for menus outside the system folders. False for any other label.
+bool writePinServiceMenu(const QString &dir, const QString &label);
+} // namespace Tessera::Ctl
