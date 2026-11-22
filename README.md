@@ -36,7 +36,13 @@ Application Launcher; Kickoff keeps working, and your own Kickoff favourites can
 
 ### Arch Linux and derivatives
 
-An AUR package is planned. Until then, build from source.
+An AUR package is planned. Until then, this script builds the same package from the
+v0.1.0 release and installs it with pacman (remove it with `--remove`):
+
+```sh
+curl -LO https://raw.githubusercontent.com/Kal-thor/tessera/main/packaging/install-tessera.sh
+bash install-tessera.sh
+```
 
 ### From source
 
