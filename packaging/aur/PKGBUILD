@@ -1,0 +1,37 @@
+# Maintainer: Kal-thor <359705621+Kal-thor at users dot noreply dot github dot com>
+
+pkgname=plasma6-applets-tessera
+_pkgname=tessera
+pkgver=0.1.0
+pkgrel=1
+pkgdesc='Tiled start menu for KDE Plasma 6: app list, search, live tiles, groups and folders'
+arch=('x86_64')
+url='https://github.com/Kal-thor/tessera'
+license=('GPL-2.0-or-later')
+depends=(
+  'glibc' 'libstdc++' 'icu'
+  'qt6-base' 'qt6-declarative'
+  'kcalendarcore' 'kconfig' 'kcoreaddons' 'kglobalaccel' 'ki18n' 'kio' 'kjobwidgets'
+  'krunner' 'kservice' 'kwindowsystem'
+  'libplasma' 'plasma-activities' 'plasma-activities-stats' 'plasma-workspace'
+  # QML modules used at runtime
+  'kcmutils' 'kiconthemes' 'kirigami' 'ksvg' 'layer-shell-qt'
+)
+makedepends=('cmake' 'extra-cmake-modules')
+source=("$_pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
+sha256sums=('SKIP')
+
+build() {
+  # KDE calendars (Akonadi) are left out: they would pull in the whole Akonadi stack.
+  # The calendar tile still reads iCal links and .ics files.
+  cmake -B build -S "$_pkgname-$pkgver" \
+    -DCMAKE_BUILD_TYPE=None \
+    -DCMAKE_INSTALL_PREFIX=/usr \
+    -DBUILD_TESTING=OFF \
+    -DTESSERA_WITH_AKONADI=OFF
+  cmake --build build
+}
+
+package() {
+  DESTDIR="$pkgdir" cmake --install build
+}
