@@ -7,6 +7,7 @@
 #include <QtMath>
 
 #include <KWindowEffects>
+#include <KWindowShadow>
 #include <Plasma/Theme>
 
 using namespace Qt::StringLiterals;
@@ -19,6 +20,11 @@ QList<QPointer<PopupFrame>> &frames()
 {
     static QList<QPointer<PopupFrame>> list;
     return list;
+}
+Plasma::Theme *sharedTheme()
+{
+    static auto *theme = new Plasma::Theme;   // shared, lives as long as the shell
+    return theme;
 }
 }
 
@@ -161,10 +167,63 @@ void PopupFrame::restore(QWindow *window)
     KWindowEffects::enableBlurBehind(window, false);
     KWindowEffects::enableBackgroundContrast(window, false);   // Plasma's frame sets its own again
     window->setMask(QRegion());
+    restoreThemeShadow(window);
     QObject::disconnect(m_frameWatch);
     m_hiddenFrame = nullptr;
     if (QQuickItem *frame = themeFrame(window)) frame->setVisible(true);
     m_changedWindow = false;
+}
+
+void PopupFrame::hideThemeShadow(QWindow *window)
+{
+    // KWin keeps one shadow per window, the last one sent: an empty one replaces Plasma's.
+    // Plasma sends its own again when the borders change (each time the popup is placed),
+    // when the window is shown again and when the theme changes: sent again after each.
+    if (!m_noShadow) m_noShadow = new KWindowShadow(this);
+    if (m_noShadow->window() != window) {
+        restoreThemeShadow(m_noShadow->window());
+        m_noShadow->setWindow(window);
+        if (window) {
+            window->installEventFilter(this);
+            const int notify = window->metaObject()->indexOfSignal("bordersChanged()");
+            if (notify >= 0) {
+                m_bordersWatch = QObject::connect(window, window->metaObject()->method(notify), this,
+                                                  metaObject()->method(metaObject()->indexOfMethod("reassertNoShadow()")));
+            }
+            m_themeWatch = connect(sharedTheme(), &Plasma::Theme::themeChanged, this,
+                                   [this] { QTimer::singleShot(0, this, &PopupFrame::reassertNoShadow); });
+        }
+    }
+    reassertNoShadow();
+}
+
+void PopupFrame::reassertNoShadow()
+{
+    if (!m_noShadow || !m_noShadow->window()) return;
+    if (m_noShadow->isCreated()) m_noShadow->destroy();
+    m_noShadow->create();
+}
+
+void PopupFrame::restoreThemeShadow(QWindow *window)
+{
+    if (!m_noShadow || !window || m_noShadow->window() != window) return;
+    QObject::disconnect(m_bordersWatch);
+    QObject::disconnect(m_themeWatch);
+    window->removeEventFilter(this);
+    if (m_noShadow->isCreated()) m_noShadow->destroy();
+    m_noShadow->setWindow(nullptr);
+    // Plasma sends its shadow again on any borders write (its setter isn't guarded)
+    if (window->metaObject()->indexOfProperty("borders") >= 0) window->setProperty("borders", window->property("borders"));
+}
+
+bool PopupFrame::eventFilter(QObject *watched, QEvent *event)
+{
+    // shown again: Plasma's shadow is sent from its own expose handler; send ours after it
+    if (event->type() == QEvent::Expose && m_noShadow && watched == m_noShadow->window()
+        && static_cast<QWindow *>(watched)->isExposed()) {
+        QTimer::singleShot(0, this, &PopupFrame::reassertNoShadow);
+    }
+    return QObject::eventFilter(watched, event);
 }
 
 QQuickItem *PopupFrame::themeFrame(QWindow *window)
@@ -225,13 +284,14 @@ void PopupFrame::apply()
             });
         }
     }
+    if (!m_noShadow || m_noShadow->window() != window) hideThemeShadow(window);
     const QRectF inWindow = m_item ? QRectF(m_item->mapToScene(m_shape.topLeft()), m_shape.size()) : m_shape;
     const QRegion shape = roundedRegion(inWindow.toAlignedRect(), int(std::round(m_radius)));
     KWindowEffects::enableBlurBehind(window, m_blur, shape);
     // Plasma's popup also sets its theme's background contrast, over the whole window: with
     // part of the window not drawn (the sliding column), that showed as a dim rectangle.
     // Same contrast, only where Tessera draws.
-    static const auto *theme = new Plasma::Theme;   // shared, lives as long as the shell
+    const Plasma::Theme *theme = sharedTheme();
     KWindowEffects::enableBackgroundContrast(window, m_blur && theme->backgroundContrastEnabled(), theme->backgroundContrast(),
                                              theme->backgroundIntensity(), theme->backgroundSaturation(), shape);
     // clicks on the transparent shadow go to whatever is below (not while a menu is open: it

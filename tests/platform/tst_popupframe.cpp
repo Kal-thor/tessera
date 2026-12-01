@@ -15,12 +15,18 @@ class FakePopup : public QQuickWindow
     Q_OBJECT
     Q_PROPERTY(int backgroundHints READ backgroundHints WRITE setBackgroundHints)
     Q_PROPERTY(int margin READ margin WRITE setMargin NOTIFY marginChanged)
+    Q_PROPERTY(int borders READ borders WRITE setBorders NOTIFY bordersChanged)
 public:
+    int borders() const { return m_borders; }
+    void setBorders(int b) { m_borders = b; ++borderWrites; Q_EMIT bordersChanged(); }   // unguarded, like Plasma's
+    int m_borders = 7;
+    int borderWrites = 0;
     int margin() const { return m_margin; }
     void setMargin(int m) { if (m == m_margin) return; m_margin = m; Q_EMIT marginChanged(); }
     int m_margin = 0;
 Q_SIGNALS:
     void marginChanged();
+    void bordersChanged();
 public:
     int backgroundHints() const { return m_hints; }
     void setBackgroundHints(int h) { m_hints = h; ++writes; }
@@ -140,6 +146,29 @@ private Q_SLOTS:
         f.setCustom(false);
         QCOMPARE(w.m_hints, 1);                       // theme frame back
         QVERIFY(w.mask().isEmpty());
+    }
+
+    // live bug: KWin kept drawing Plasma's theme shadow around the whole window, a strip with
+    // a hard edge above Tessera's own background. Taken off while custom; when Tessera lets go,
+    // the borders are written back so Plasma sends its shadow again.
+    void themeShadowComesBackAfterCustom()
+    {
+        FakePopup w;
+        w.resize(400, 300);
+        QQuickItem item(w.contentItem());
+        item.setSize({400, 300});
+        PopupFrame f;
+        f.setItem(&item);
+        f.setCustom(true);
+        QCOMPARE(w.borderWrites, 0);                  // borders themselves untouched
+        w.setBorders(5);                              // Plasma places the popup: handled, no loop
+        QCOMPARE(w.borderWrites, 1);
+        f.setCustom(false);
+        QCOMPARE(w.borderWrites, 2);                  // rewritten: Plasma's shadow back
+        QCOMPARE(w.m_borders, 5);                     // same value
+        f.setCustom(true);
+        f.setItem(nullptr);                           // leaving the window: also put back
+        QCOMPARE(w.borderWrites, 3);
     }
 
     void unsupportedWindowIsLeftAlone()

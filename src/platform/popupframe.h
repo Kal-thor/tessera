@@ -10,6 +10,8 @@
 #include <QSet>
 #include <QVariant>
 
+class KWindowShadow;
+
 // The one place that touches the popup window itself. With `custom` on, Plasma's theme
 // frame is switched off (the window's public "backgroundHints" property) so Tessera can
 // draw its own background; blur goes behind the drawn shape (KWindowEffects) and clicks
@@ -71,12 +73,21 @@ Q_SIGNALS:
     void changed();
 private Q_SLOTS:
     void reassertMargin();
+    void reassertNoShadow();
 Q_SIGNALS:
     void supportedChanged();
 
 private:
     void apply();
     void restore(QWindow *window);
+    // Plasma's theme shadow (KWin draws it around the whole window, outside Tessera's
+    // drawn shape, with a hard edge where the hidden frame was): replaced by an empty one
+    void hideThemeShadow(QWindow *window);
+    void restoreThemeShadow(QWindow *window);
+    bool eventFilter(QObject *watched, QEvent *event) override;
+    KWindowShadow *m_noShadow = nullptr;
+    QMetaObject::Connection m_bordersWatch;
+    QMetaObject::Connection m_themeWatch;
     QPointer<QQuickItem> m_item;
     QPointer<QWindow> m_window;
     QMetaObject::Connection m_shownWatch;
