@@ -33,6 +33,21 @@ private Q_SLOTS:
         QCOMPARE(urls.value(5), QUrl(u"file:///etc/hostname"_s));
         QCOMPARE(urls.value(6), QUrl(u"applications:org.kde.konsole.desktop"_s));
     }
+    void pinNetworkLocations()
+    {
+        // what Dolphin hands the service menu for a network share
+        QString error;
+        const QList<QUrl> urls = Ctl::pinUrls({u"smb://truenas.local/Raid"_s, u"sftp://kal@nas/home/kal/x.pdf"_s,
+                                               u"nfs://nas/export"_s, u"webdavs://dav.example.org/files"_s},
+                                              u"/tmp"_s, &error);
+        QVERIFY2(error.isEmpty(), qPrintable(error));
+        QCOMPARE(urls.size(), 4);
+        QCOMPARE(urls.value(0), QUrl(u"smb://truenas.local/Raid"_s));
+        QVERIFY(isNetworkUrl(urls.value(1)));
+        QVERIFY(!isNetworkUrl(QUrl(u"https://kde.org"_s)));
+        QVERIFY(!isPinnableUrl(QUrl(u"smb:///nohost"_s)));          // a server is required
+        QVERIFY(!isPinnableUrl(QUrl(u"data:text/html,hi"_s)));
+    }
     void serviceMenu()
     {
         QTemporaryDir dir;

@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
 
 #include "tilemodel.h"
+#include "ctlargs.h"
 #include "kickofffavorites.h"
 #include "pinservice.h"
 #include <KLocalizedString>
@@ -115,7 +116,15 @@ static QVariantMap tileToVariant(const Tile &t, int columns = 6, bool cellAligne
     } else if (t.type == u"url") {
         if (name.isEmpty()) name = t.url.fileName().isEmpty() ? t.url.toDisplayString() : t.url.fileName();
         if (icon.isEmpty()) {
-            icon = t.url.isLocalFile() ? QMimeDatabase().mimeTypeForFile(t.url.toLocalFile()).iconName() : QStringLiteral("internet-web-browser");
+            if (t.url.isLocalFile()) {
+                icon = QMimeDatabase().mimeTypeForFile(t.url.toLocalFile()).iconName();
+            } else if (Tessera::isNetworkUrl(t.url)) {
+                // a share or folder on a server; a file on one gets its type's icon
+                const QMimeType mime = QMimeDatabase().mimeTypeForFile(t.url.fileName(), QMimeDatabase::MatchExtension);
+                icon = mime.isDefault() ? QStringLiteral("folder-network") : mime.iconName();
+            } else {
+                icon = QStringLiteral("internet-web-browser");
+            }
         }
         installed = !t.url.isLocalFile() || QFileInfo::exists(t.url.toLocalFile());
     }
@@ -303,7 +312,7 @@ QStringList TileModel::pinDropped(const QStringList &storageIds, const QList<QUr
         const QString sid = storageIdForUrl(url);
         if (!sid.isEmpty()) {
             add(pinApp(sid));
-        } else if (!appsOnly && url.isValid() && (url.isLocalFile() || url.scheme() == u"http" || url.scheme() == u"https")) {
+        } else if (!appsOnly && Tessera::isPinnableUrl(url)) {
             add(pinUrl(url, QString(), QString()));
         }
     }

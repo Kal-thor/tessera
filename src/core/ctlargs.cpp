@@ -9,6 +9,27 @@
 
 using namespace Qt::StringLiterals;
 
+namespace Tessera
+{
+
+bool isNetworkUrl(const QUrl &url)
+{
+    static const QStringList schemes{u"smb"_s, u"sftp"_s, u"fish"_s, u"nfs"_s, u"ftp"_s, u"ftps"_s,
+                                     u"webdav"_s, u"webdavs"_s, u"dav"_s, u"davs"_s};
+    return url.isValid() && schemes.contains(url.scheme().toLower()) && !url.host().isEmpty();
+}
+
+bool isPinnableUrl(const QUrl &url)
+{
+    if (!url.isValid()) return false;
+    if (url.isLocalFile()) return true;
+    const QString scheme = url.scheme().toLower();
+    if ((scheme == u"http"_s || scheme == u"https"_s) && !url.host().isEmpty()) return true;
+    return isNetworkUrl(url);
+}
+
+} // namespace Tessera
+
 namespace Tessera::Ctl
 {
 
@@ -27,7 +48,7 @@ QList<QUrl> pinUrls(const QStringList &args, const QString &cwd, QString *error)
             continue;
         }
         const QUrl u(a, QUrl::StrictMode);
-        if (u.isValid() && (u.scheme() == u"https"_s || u.scheme() == u"http"_s || u.scheme() == u"file"_s) && (u.isLocalFile() || !u.host().isEmpty())) {
+        if (isPinnableUrl(u)) {
             out << u;
             continue;
         }
